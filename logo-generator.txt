@@ -1,0 +1,19 @@
+Create a modern, professional logo for "OrbixGloble" — a fintech/trading platform.
+
+Visual cues: abstract globe, upward candlestick/sparkline element, sense of motion and trust.
+
+Style: minimalist, geometric, slightly futuristic.
+
+Colors: navy (#0B2340), gold (#D4AF37), accent green (#00B37E).
+
+Output: SVG primary logo + simplified icon mark. Provide variations for dark and light backgrounds.
+
+Additional details:
+- The globe should be stylized with geometric lines or orbits
+- Incorporate an upward trending chart or candlestick pattern subtly within or alongside the globe
+- The typography should be clean and modern (sans-serif)
+- Create both a horizontal wordmark with icon and a standalone icon version
+- Ensure the logo works well at small sizes (favicon, app icon)
+- The design should convey trust, innovation, and global reach
+- Consider using gradient effects with the navy and gold colors
+- The overall feel should be premium and enterprise-grade

@@ -1,0 +1,22 @@
+<!-- OG Image Placeholder - Replace with actual image -->
+<svg width="1200" height="630" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#0B2340"/>
+  <g transform="translate(600, 315)">
+    <!-- Globe -->
+    <circle cx="0" cy="-50" r="80" stroke="#D4AF37" stroke-width="4" fill="none"/>
+    <path d="M0 -130C0 -130 -50 -80 -50 -50C-50 -20 0 30 0 30" stroke="#D4AF37" stroke-width="4" fill="none"/>
+    <path d="M0 -130C0 -130 50 -80 50 -50C50 -20 0 30 0 30" stroke="#D4AF37" stroke-width="4" fill="none"/>
+    <path d="M-80 -50L80 -50" stroke="#D4AF37" stroke-width="4"/>
+    <!-- Chart line -->
+    <path d="M-60 20L-40 10L-20 15L0 5L20 0L40 -10L60 -15" stroke="#00B37E" stroke-width="4" fill="none" stroke-linecap="round"/>
+  </g>
+  <text x="600" y="420" font-family="Arial, sans-serif" font-size="72" font-weight="bold" fill="white" text-anchor="middle">
+    OrbixGloble
+  </text>
+  <text x="600" y="480" font-family="Arial, sans-serif" font-size="32" fill="#D4AF37" text-anchor="middle">
+    Trading &amp; Market Insights
+  </text>
+  <text x="600" y="550" font-family="Arial, sans-serif" font-size="24" fill="#ffffff" opacity="0.8" text-anchor="middle">
+    Next-Generation Trading Platform
+  </text>
+</svg>
