@@ -20,7 +20,7 @@ export default function Header() {
       <nav className="section-container" aria-label="Main navigation">
         <div className="flex items-center justify-between h-16 md:h-20">
           {/* Logo */}
-          <Link to="/" className="flex items-center space-x-2 focus:outline-none focus:ring-2 focus:ring-primary rounded-lg" aria-label="Veloce Global Ventures Home">
+          <Link to="/" className="flex items-center space-x-2 focus:outline-none focus:ring-2 focus:ring-primary rounded-lg" aria-label="Orbix Globle Inc Home">
             <Logo className="h-8 md:h-10 w-auto min-w-full" />
           </Link>
 

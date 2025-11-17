@@ -41,7 +41,7 @@ export default function WhyOrbix() {
         <div className="text-center mb-12">
           <h2 className="section-title">Connecting Global Commerce with Precision</h2>
           <p className="section-subtitle mx-auto">
-            For over two decades, Veloce Global Ventures has been the trusted logistics partner for businesses seeking reliable, efficient, and cost-effective import freight solutions.
+            For over two decades, Orbix Globle Inc has been the trusted logistics partner for businesses seeking reliable, efficient, and cost-effective import freight solutions.
           </p>
         </div>
 

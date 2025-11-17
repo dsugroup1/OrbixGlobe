@@ -3,29 +3,29 @@ import { useState } from 'react'
 const testimonials = [
   {
     id: 1,
-    name: 'Sarah Chen',
-    role: 'Supply Chain Director',
-    company: 'TechFlow Solutions',
+    name: 'keval Sharma',
+    city: 'pune',
+    state: 'Maharashtra',
     content:
-      "Veloce Global Ventures has transformed our supply chain operations. Their expertise in customs clearance and freight forwarding has reduced our shipping costs by 25% while improving delivery times. Outstanding service!",
+      "Orbix Globle Inc has transformed our supply chain operations. Their expertise in customs clearance and freight forwarding has reduced our shipping costs by 25% while improving delivery times. Outstanding service!",
     avatar: '👩‍💼',
   },
   {
     id: 2,
-    name: 'Michael Rodriguez',
-    role: 'Operations Manager',
-    company: 'Global Manufacturing Inc.',
+    name: 'Rajesh Kumar',
+    city: 'chapra',
+    state: 'Bihar',
     content:
-      'Working with Veloce for over 3 years has been exceptional. Their air freight services are reliable, and their customer support team is always available to handle urgent shipments. Highly recommended for international trade.',
+      'Working with Orbix Globle Inc for over 3 years has been exceptional. Their air freight services are reliable, and their customer support team is always available to handle urgent shipments. Highly recommended for international trade.',
     avatar: '👨',
   },
   {
     id: 3,
-    name: 'Emma Thompson',
-    role: 'Logistics Coordinator',
-    company: 'Premium Imports Ltd.',
+    name: 'surendar Patel',
+    city: 'gandhinagar',
+    state: 'Gujarat',
     content:
-      'The warehousing and distribution services provided by Veloce have streamlined our inventory management. Their technology platform gives us real-time visibility, and their team is incredibly professional.',
+      'The warehousing and distribution services provided by Orbix Globle Inc have streamlined our inventory management. Their technology platform gives us real-time visibility, and their team is incredibly professional.',
     avatar: '👩‍💼',
   },
 ]
@@ -66,7 +66,7 @@ export default function Testimonials() {
                     {testimonials[activeIndex].name}
                   </div>
                   <div className="text-sm text-neutral-600">
-                    {testimonials[activeIndex].role}, {testimonials[activeIndex].company}
+                    {testimonials[activeIndex].city}, {testimonials[activeIndex].state}
                   </div>
                 </div>
               </div>
